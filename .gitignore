@@ -1,0 +1,19 @@
+# Common
+venv
+__pycache__
+dist
+node_modules
+.eslintcache
+vite.config.*.timestamp*
+
+# MacOS
+.DS_Store
+
+# Local env files
+*.env
+*.local
+
+# Logs
+logs
+
+# python3
